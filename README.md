@@ -187,6 +187,8 @@ membrane-screen report     # results/results_table.md, figures/, this README's r
 ```
 `python -m memscreen.metrics` recomputes every number from the saved predictions in seconds.
 
+A clean rerun (fresh clone, fresh environment from `environment.yml`, the commands above) reproduces every results file byte for byte; the check is recorded in `results/clean_rerun.json`.
+
 ## Limitations
 - Small data: few families are large enough to hold out, so intervals are wide.
 - Values are compiled from the literature; the source of each value is not given. CO2/N2 selectivity is not
