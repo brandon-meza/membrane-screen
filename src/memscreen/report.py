@@ -94,13 +94,28 @@ def tables(m: dict, audit: dict, sel: pd.DataFrame) -> str:
     return "\n".join(L) + "\n"
 
 
+def audit_block(a: dict) -> str:
+    f = a["flags"]
+    rows = [("Polymers in Dataset.csv", a["n_polymers"]), ("With a CO2 value", a["labels_present"]["CO2"]),
+            ("FTIR spectrum keys in graphs.csv / polymers they cover", f"{a['spectra_rows']} / {a['polymers_with_spectra']}"),
+            ("FTIR spectrum files in the deposit", a["spectra_files_in_archive"]),
+            ("Chlorine missing from the SMILES (with an empty `()` left)", f"{f['chlorine_missing']} ({f['empty_branch']})"),
+            ("Polymers sharing one SMILES with a differently named polymer (groups)", f"{f['shared_smiles']} ({a['shared_smiles_groups']})"),
+            ("SMILES empty / not parseable / not a two-ended repeat unit", f"{f['smiles_empty']} / {f['smiles_unparseable']} / {f['not_repeat_unit']}"),
+            ("`Atoms` column disagrees with the SMILES", f["atoms_column_mismatch"]),
+            ("Mapping rows pointing to ids not in the table", a["spectra_rows_for_missing_items"]),
+            ("Polymers passing every structure check (main set)", a["structure_ok"])]
+    return "\n| Audit item | Count |\n|---|---|\n" + "\n".join(f"| {k} | {v} |" for k, v in rows) + "\n\n"
+
+
 def figures(oof: pd.DataFrame, m: dict, sel: pd.DataFrame, fig_dir: pathlib.Path) -> None:
     fig_dir.mkdir(parents=True, exist_ok=True)
     g = oof[(oof["set"] == "main") & (oof["scheme"] == "S1") & (oof["config"] == MAIN)]
     a = repeat_avg(g)
     fig, ax = plt.subplots(figsize=(5.5, 5))
-    for fam, gf in a.groupby("family"):
-        ax.scatter(gf["y"], gf["pred"], s=16, label=fam, alpha=0.8)
+    cmap = plt.get_cmap("tab20")
+    for j, (fam, gf) in enumerate(a.groupby("family")):
+        ax.scatter(gf["y"], gf["pred"], s=16, label=fam, alpha=0.85, color=cmap(j % 20))
     lo, hi = min(a["y"].min(), a["pred"].min()) - 0.3, max(a["y"].max(), a["pred"].max()) + 0.3
     ax.plot([lo, hi], [lo, hi], "k--", lw=1)
     ax.set(xlim=(lo, hi), ylim=(lo, hi), xlabel="Observed log10 CO2 permeability (Barrer)",
@@ -144,4 +159,8 @@ def make_report(results_dir: pathlib.Path, fig_dir: pathlib.Path, root: pathlib.
         t = readme.read_text()
         a, b = "<!-- BEGIN RESULTS -->", "<!-- END RESULTS -->"
         if a in t and b in t:
-            readme.write_text(t.split(a)[0] + a + "\n" + md + b + t.split(b)[1])
+            t = t.split(a)[0] + a + "\n" + md + b + t.split(b)[1]
+        a2, b2 = "<!-- BEGIN AUDIT -->", "<!-- END AUDIT -->"
+        if a2 in t and b2 in t:
+            t = t.split(a2)[0] + a2 + "\n" + audit_block(audit) + b2 + t.split(b2)[1]
+        readme.write_text(t)
