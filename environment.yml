@@ -172,6 +172,3 @@ dependencies:
   - xorg-xorgproto=2025.1
   - zlib-ng=2.3.3
   - zstd=1.5.7
-  - pip:
-    - memscreen==0.1.0
-
