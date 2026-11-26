@@ -1,0 +1,205 @@
+Item,Polymer,smiles_empty,smiles_unparseable,canonical_smiles,not_repeat_unit,chlorine_missing,empty_branch,atoms_column_mismatch,shared_smiles,shared_smiles_same_co2,structure_ok,group
+1,Poly(chlorotrifluoroethylene),False,True,,False,True,True,True,False,False,False,
+2,"Poly(vinyl chloride), PVC",False,True,,False,True,True,True,False,False,False,
+3,"Poly(vinyl fluoride), PVF",False,False,*CC(*)F,False,False,False,False,False,False,True,*CC(*)F
+4,"Poly(vinylidene chloride), PVDC",False,True,,False,True,True,True,False,False,False,
+5,"Poly(vinylidene fluoride), PVDF",False,False,*CC(*)(F)F,False,False,False,False,False,False,True,*CC(*)(F)F
+6,"Teflon, PTFE",False,False,*C(*)(F)F,False,False,False,False,False,False,True,*C(*)(F)F
+7,"Polychloroprene, Neoprene",False,True,,False,True,True,True,False,False,False,
+8,Poly(acrylamide),False,False,*CC(*)C(N)=O,False,False,False,False,False,False,True,*CC(*)C(N)=O
+9,"Poly(N,N-dimethylacrylamide)",False,False,*CC(*)C(=O)N(C)C,False,False,False,True,False,False,True,*CC(*)C(=O)N(C)C
+10,Poly(2-cyanobutyl acrylate),False,False,*CC(*)C(=O)OCC(C#N)CC,False,False,False,True,False,False,True,*CC(*)C(=O)OCC(C#N)CC
+11,Poly(2-cyanoethyl acrylate),False,False,*CC(*)C(=O)OCCC#N,False,False,False,True,False,False,True,*CC(*)C(=O)OCCC#N
+12,Poly(2-ethylhexyl acrylate),False,False,*CC(*)C(=O)OCC(CC)CCCC,False,False,False,False,False,False,True,*CC(*)C(=O)OCC(CC)CCCC
+13,"Poly(2,2,3,3-tetrafluoropropyl acrylate)",False,False,*CC(*)(C)C(=O)OC(F)C(F)(F)F,False,False,False,True,False,False,True,*CC(*)(C)C(=O)OC(F)C(F)(F)F
+14,"Poly(3,3,5-trimethylcyohexyl acrylate)",False,False,*CC(*)C(=O)OC1CC(C)CC(C)(C)C1,False,False,False,False,False,False,True,*CC(*)C(=O)OC1CC(C)CC(C)(C)C1
+15,Poly(4-cyanobutyl acrylate),False,False,*CC(*)C(=O)OCCCCC#N,False,False,False,True,False,False,True,*CC(*)C(=O)OCCCCC#N
+16,"Poly(acrylic acid), PAA",False,False,*CC(*)C(=O)O,False,False,False,False,False,False,True,*CC(*)C(=O)O
+17,Poly(benzyl acrylate),False,False,*CC(*)C(=O)OCc1ccccc1,False,False,False,False,False,False,True,*CC(*)C(=O)OCc1ccccc1
+18,Poly(butyl acrylate),False,False,*CC(*)C(=O)OCCCC,False,False,False,False,False,False,True,*CC(*)C(=O)OCCCC
+19,Poly(cyanomethyl acrylate),False,False,*CC(*)C(=O)OCC#N,False,False,False,True,True,True,False,*CC(*)C(=O)OCC#N
+20,Poly(cyohexyl acrylate),False,False,*CC(*)C(=O)OC1CCCCC1,False,False,False,False,False,False,True,*CC(*)C(=O)OC1CCCCC1
+21,Poly(dodecyl acrylate),False,False,*CC(*)C(=O)OCCCCCCCCCCCC,False,False,False,False,False,False,True,*CC(*)C(=O)OCCCCCCCCCCCC
+22,Poly(ethyl acrylate),False,False,*CC(*)C(=O)OCC,False,False,False,False,False,False,True,*CC(*)C(=O)OCC
+23,Poly(hexyl acrylate),False,False,*CC(*)C(=O)OCCCCCC,False,False,False,True,False,False,True,*CC(*)C(=O)OCCCCCC
+24,Poly(isobornyl acrylate),False,False,*CC(*)C(=O)OC1CC2CCC1(C)C2(C)C,False,False,False,True,False,False,True,*CC(*)C(=O)OC1CC2CCC1(C)C2(C)C
+25,Poly(isobutyl acrylate),False,False,*CC(*)C(=O)OCC(C)C,False,False,False,True,False,False,True,*CC(*)C(=O)OCC(C)C
+26,Poly(isopropyl acrylate),False,False,*CC(*)C(=O)OC(C)C,False,False,False,True,False,False,True,*CC(*)C(=O)OC(C)C
+27,"Poly(methyl acrylate), PMA",False,False,*CC(*)C(=O)OC,False,False,False,True,False,False,True,*CC(*)C(=O)OC
+28,Poly(nonyl acrylate),False,False,*CC(*)C(=O)OCCCCCCCCC,False,False,False,True,False,False,True,*CC(*)C(=O)OCCCCCCCCC
+29,Poly(octadecyl acrylate),False,False,*CC(*)C(=O)OCCCCCCCCCCCCCCCCCC,False,False,False,False,False,False,True,*CC(*)C(=O)OCCCCCCCCCCCCCCCCCC
+30,Poly(phenoxyethyl acrylate),False,False,*CC(*)C(=O)OCCOc1ccccc1,False,False,False,False,False,False,True,*CC(*)C(=O)OCCOc1ccccc1
+31,Poly(propyl acrylate),False,False,*CC(*)C(=O)OCCC,False,False,False,False,False,False,True,*CC(*)C(=O)OCCC
+32,Poly(sec-butyl acrylate),False,False,*CC(*)C(=O)OC(C)CC,False,False,False,False,False,False,True,*CC(*)C(=O)OC(C)CC
+33,Poly(tert-butyl acrylate),False,False,*CC(*)C(=O)OC(C)(C)C,False,False,False,False,False,False,True,*CC(*)C(=O)OC(C)(C)C
+34,Poly(tetrahydro furfuryl acrylate),False,False,*CC(*)C(=O)OCC1CCCO1,False,False,False,False,False,False,True,*CC(*)C(=O)OCC1CCCO1
+35,Poly(1-butene),False,False,*CC(*)CC,False,False,False,True,False,False,True,*CC(*)CC
+36,Poly(1-octene),False,False,*CC(*)CCCCCC,False,False,False,True,False,False,True,*CC(*)CCCCCC
+37,Poly(1-pentene),False,False,*CC(*)CCC,False,False,False,True,True,True,False,*CC(*)CCC
+38,Poly(4-methylpent-1-ene),False,False,*CC(*)CC(C)C,False,False,False,True,False,False,True,*CC(*)CC(C)C
+39,Poly(cyohexylethene),False,False,*CC(*)C1CCCCC1,False,False,False,True,False,False,True,*CC(*)C1CCCCC1
+40,Poly(ethylene),True,False,,True,False,False,True,False,False,False,
+41,Poly(isobutene),False,False,*CC(*)(C)C,False,False,False,False,False,False,True,*CC(*)(C)C
+42,Poly(propylene),False,False,*CC(*)C,False,False,False,False,False,False,True,*CC(*)C
+43,Poly[1-(tert-butyl)ethene],False,False,*CCCC(*)(C)C,False,False,False,False,False,False,True,*CCCC(*)(C)C
+45,"Poly(8-aminooctanoic acid), Nylon 8",False,False,*CCCCCCCC(=O)N*,False,False,False,True,False,False,True,*CCCCCCCC(=O)N*
+46,"Poly(caprolactam), Nylon 6",False,False,*CCCCCC(=O)N*,False,False,False,True,False,False,True,*CCCCCC(=O)N*
+47,"Poly(hexamethylene adipamide), Nylon 6,6",False,False,*CCCCCCNC(=O)CCCCC(=O)N*,False,False,False,True,False,False,True,*CCCCCCNC(=O)CCCCC(=O)N*
+48,"Poly(hexamethylene sebacamide), Nylon 6,10",False,False,*CCCCCCNC(=O)CCCCCCCCC(=O)N*,False,False,False,True,False,False,True,*CCCCCCNC(=O)CCCCCCCCC(=O)N*
+49,"Poly(iminoadipoyliminoheptamethylene), Nylon 7,6",False,False,*CCCCCCCNC(=O)CCCCC(=O)N*,False,False,False,True,False,False,True,*CCCCCCCNC(=O)CCCCC(=O)N*
+50,"Poly(iminosebacoyliminodecamethylene), Nylon 10,10",False,False,*CCCCCCCCCCNC(=O)CCCCCCCCC(=O)N*,False,False,False,True,False,False,True,*CCCCCCCCCCNC(=O)CCCCCCCCC(=O)N*
+51,"Poly(m-phenylene terephthalamide), Nomex MPDI",False,False,*Nc1cccc(NC(=O)c2ccc(C(*)=O)cc2)c1,False,False,False,True,False,False,True,*Nc1cccc(NC(=O)c2ccc(C(*)=O)cc2)c1
+52,"Poly(p-phenylene terephthalamide), Kevlar, PPTA",False,False,*Nc1ccc(NC(=O)c2ccc(C(*)=O)cc2)cc1,False,False,False,True,False,False,True,*Nc1ccc(NC(=O)c2ccc(C(*)=O)cc2)cc1
+53,"Poly(?-dodecanamide), Nylon 12",False,False,*CCCCCCCCCCCC(=O)N*,False,False,False,True,False,False,True,*CCCCCCCCCCCC(=O)N*
+54,"Poly(?-undecanamide), Nylon 11",False,False,*CCCCCCCCCCC(=O)N*,False,False,False,True,False,False,True,*CCCCCCCCCCC(=O)N*
+55,"Poly(4,4'-methylenedioxy dibenzoic anhydride)",False,True,,False,False,False,True,False,False,False,
+56,"Poly(4,4'-pentamethylenedibenzoic anhydride)",False,False,*OC(=O)c1ccc(CCCCCc2ccc(C(*)=O)cc2)cc1,False,False,False,False,False,False,True,*OC(=O)c1ccc(CCCCCc2ccc(C(*)=O)cc2)cc1
+57,"Poly(4,4'-tetramethylenedibenzoic anhydride)",False,False,*OC(=O)c1ccc(CCCCc2ccc(C(*)=O)cc2)cc1,False,False,False,False,False,False,True,*OC(=O)c1ccc(CCCCc2ccc(C(*)=O)cc2)cc1
+58,Poly(isophthalic anhydride),False,False,*OC(=O)c1cccc(C(*)=O)c1,False,False,False,False,False,False,True,*OC(=O)c1cccc(C(*)=O)c1
+59,"Poly(1,2-ethylene carbonate)",False,False,*CCOC(=O)O*,False,False,False,False,False,False,True,*CCOC(=O)O*
+60,"Poly(1,2-propylene carbonate) , PPC",False,False,*OC(C)COC(*)=O,False,False,False,False,False,False,True,*OC(C)COC(*)=O
+61,"Poly(1,4-cyohexanecarbonate)",False,False,*OC1CCC(OC(*)=O)CC1,False,False,False,False,False,False,True,*OC1CCC(OC(*)=O)CC1
+62,"Poly(1,5-pentylene carbonate)",False,False,*CCCCCOC(=O)O*,False,False,False,False,False,False,True,*CCCCCOC(=O)O*
+63,"Poly(1,6-hexylene carbonate)",False,False,*CCCCCCOC(=O)O*,False,False,False,False,False,False,True,*CCCCCCOC(=O)O*
+64,"Poly(1,8-octylene carbonate)",False,False,*CCCCCCCCOC(=O)O*,False,False,False,False,False,False,True,*CCCCCCCCOC(=O)O*
+65,"Poly(2,6,3',5'-tetrachloro bisphenol A carbonate)",False,True,,False,True,True,True,False,False,False,
+67,"Poly(4,4'-thiodiphenylene carbonate)",False,False,*Oc1ccc(Sc2ccc(OC(*)=O)cc2)cc1,False,False,False,True,False,False,True,*Oc1ccc(Sc2ccc(OC(*)=O)cc2)cc1
+68,Poly(Bisphenol A carbonate),False,False,*Oc1ccc(C(C)(C)c2ccc(OC(*)=O)cc2)cc1,False,False,False,False,False,False,True,*Oc1ccc(C(C)(C)c2ccc(OC(*)=O)cc2)cc1
+70,Poly(Bisphenol B carbonate),False,False,CCC(C)(c1ccc(O)cc1)c1ccc(OC=O)cc1,True,False,False,False,False,False,False,CCC(C)(c1ccc(O)cc1)c1ccc(OC=O)cc1
+71,Poly(Bisphenol C carbonate),False,False,Cc1cc(C(C)(C)c2ccc(OC=O)c(C)c2)ccc1O,True,False,False,False,False,False,False,Cc1cc(C(C)(C)c2ccc(OC=O)c(C)c2)ccc1O
+72,Poly(tetramethyl Bisphenol A carbonate),False,False,*Oc1c(C(OC(*)=O)c2ccc(C)c(C)c2)ccc(C)c1C,False,False,False,False,False,False,True,*Oc1c(C(OC(*)=O)c2ccc(C)c(C)c2)ccc(C)c1C
+73,Poly(Bisphenol E carbonate),False,False,CC(c1ccc(O)cc1)c1ccc(OC=O)cc1,True,False,False,False,False,False,False,CC(c1ccc(O)cc1)c1ccc(OC=O)cc1
+75,Poly(methyl cyanoacrylate),False,False,*CC(*)C(=O)OCC#N,False,False,False,True,True,True,False,*CC(*)C(=O)OCC#N
+76,Poly(ethyl cyanoacrylate),False,False,*CC(*)(C#N)C(=O)OCC,False,False,False,True,False,False,True,*CC(*)(C#N)C(=O)OCC
+77,Poly(butyl cyanoacrylate),False,False,*CC(*)(C#N)C(=O)OCCCC,False,False,False,True,False,False,True,*CC(*)(C#N)C(=O)OCCCC
+78,"PoIy(1,2-butadiene)",False,False,*C=CCC*,False,False,False,True,True,False,False,*C=CCC*
+79,PoIy(1-pentenylene),False,False,*CC(*)CCC,False,False,False,True,True,True,False,*CC(*)CCC
+80,"Poly(1,4-butadiene)",False,False,*C=CCC*,False,False,False,True,True,False,False,*C=CCC*
+81,Poly(1-methyl-1-butenylene),False,False,*CCC=C(*)C,False,False,False,True,False,False,True,*CCC=C(*)C
+82,Poly(norbornene),False,False,*C=CC1CCC(*)C1,False,False,False,True,False,False,True,*C=CC1CCC(*)C1
+83,"Poly(1,4-butylene adipate)",False,False,*CCCCOC(=O)CCCCC(=O)O*,False,False,False,False,False,False,True,*CCCCOC(=O)CCCCC(=O)O*
+86,Poly(caprolactone),False,False,*CCCCCC(=O)O*,False,False,False,False,False,False,True,*CCCCCC(=O)O*
+87,Poly(decamethylene terephthalate),False,False,*CCCCCCCCCCOC(=O)c1ccc(C(=O)O*)cc1,False,False,False,False,False,False,True,*CCCCCCCCCCOC(=O)c1ccc(C(=O)O*)cc1
+88,Poly(nonamethylene terephthalate),False,False,*CCCCCCCCCOC(=O)c1ccc(C(=O)O*)cc1,False,False,False,False,False,False,True,*CCCCCCCCCOC(=O)c1ccc(C(=O)O*)cc1
+89,"Poly(ethylene 2,6-naphthalate)",False,False,*CCOC(=O)c1ccc2cc(C(=O)O*)ccc2c1,False,False,False,False,False,False,True,*CCOC(=O)c1ccc2cc(C(=O)O*)ccc2c1
+90,Poly(ethylene adipate),False,False,*CCOC(=O)CCCCC(=O)O*,False,False,False,False,False,False,True,*CCOC(=O)CCCCC(=O)O*
+91,Poly(ethylene phthalate),False,False,*CCOC(=O)c1ccccc1C(=O)O*,False,False,False,False,False,False,True,*CCOC(=O)c1ccccc1C(=O)O*
+92,Poly(ethylene terephthalate),False,False,*CCOC(=O)c1ccc(C(=O)O*)cc1,False,False,False,True,False,False,True,*CCOC(=O)c1ccc(C(=O)O*)cc1
+93,Poly(hexamethylene terephthalate),False,False,*CCCCCCOC(=O)c1ccc(C(=O)O*)cc1,False,False,False,True,False,False,True,*CCCCCCOC(=O)c1ccc(C(=O)O*)cc1
+94,Poly(neopentyl glycol succinate),False,False,CC(C)(O)COC(=O)CCC(=O)O,True,False,False,True,False,False,False,CC(C)(O)COC(=O)CCC(=O)O
+95,Poly-(R)-3-hydroxybutyrate,False,False,*OC(C)CC(*)=O,False,False,False,True,False,False,True,*OC(C)CC(*)=O
+96,Poly(trimethylene terephthalate),False,False,*CCCOC(=O)c1ccc(C(=O)O*)cc1,False,False,False,True,False,False,True,*CCCOC(=O)c1ccc(C(=O)O*)cc1
+97,Poly[(tetramethylene isophthalate),False,False,*CCCCOC(=O)c1cccc(C(=O)O*)c1,False,False,False,False,False,False,True,*CCCCOC(=O)c1cccc(C(=O)O*)c1
+98,Poly[(tetramethylene terephthalate),False,False,*CCCCOC(=O)c1ccc(C(=O)O*)cc1,False,False,False,False,False,False,True,*CCCCOC(=O)c1ccc(C(=O)O*)cc1
+99,Poly(Bisphenol A terephthalate),False,False,*Oc1ccc(C(C)(C)c2ccc(OC(=O)c3ccc(C(*)=O)cc3)cc2)cc1,False,False,False,True,False,False,True,*Oc1ccc(C(C)(C)c2ccc(OC(=O)c3ccc(C(*)=O)cc3)cc2)cc1
+100,Poly(tetramethyl bisphenol A terephthalate),False,False,Cc1cc(C(C)(C)c2ccc(OC(=O)c3cc(C)c(C(=O)O)cc3C)cc2C)ccc1O,True,False,False,True,False,False,False,Cc1cc(C(C)(C)c2ccc(OC(=O)c3cc(C)c(C(=O)O)cc3C)cc2C)ccc1O
+101,Poly(tetrachloro Bisphenol A terephthalate),False,True,,False,True,True,True,False,False,False,
+102,Poly(diisopropyl Bisphenol A terephthalate),False,False,CC(C)OC(=O)c1ccc(C(=O)Oc2ccc(C(C)(C)c3ccc(OC(C)C)cc3)cc2)cc1,True,False,False,True,False,False,False,CC(C)OC(=O)c1ccc(C(=O)Oc2ccc(C(C)(C)c3ccc(OC(C)C)cc3)cc2)cc1
+103,Poly(diisobutyl Bisphenol A terephthalate),False,False,CC(C)COC(=O)c1ccc(C(=O)Oc2ccc(C(C)(C)c3ccc(OCC(C)C)cc3)cc2)cc1,True,False,False,True,False,False,False,CC(C)COC(=O)c1ccc(C(=O)Oc2ccc(C(C)(C)c3ccc(OCC(C)C)cc3)cc2)cc1
+104,Poly(Bisphenol C terephthalate),False,False,Cc1cc(C(C)(C)c2ccc(OC(=O)c3ccc(C(=O)O)cc3)c(C)c2)ccc1O,True,False,False,True,False,False,False,Cc1cc(C(C)(C)c2ccc(OC(=O)c3ccc(C(=O)O)cc3)c(C)c2)ccc1O
+105,Poly(bisphenol AP isophthalate),False,False,Cc1cc(C(C)(c2ccccc2)c2ccc(OC(=O)c3ccc(C(=O)O)cc3)c(C)c2)ccc1O,True,False,False,True,False,False,False,Cc1cc(C(C)(c2ccccc2)c2ccc(OC(=O)c3ccc(C(=O)O)cc3)c(C)c2)ccc1O
+106,"Polyglycolide, PGL",False,False,*CC(=O)O*,False,False,False,True,False,False,True,*CC(=O)O*
+107,"Polylactic acid, PLA",False,False,*OC(C)C(*)=O,False,False,False,False,False,False,True,*OC(C)C(*)=O
+108,"Poly(ether ketone ketone), PEKK",False,False,*Oc1ccc(C(=O)c2ccc(C(=O)c3ccc(*)cc3)cc2)cc1,False,False,False,True,False,False,True,*Oc1ccc(C(=O)c2ccc(C(=O)c3ccc(*)cc3)cc2)cc1
+112,Poly(diethyl fumarate),False,False,*C(*)C(=O)OCC,False,False,False,False,False,False,True,*C(*)C(=O)OCC
+113,Poly(dimethyl fumarate),False,False,*C(*)C(=O)OC,False,False,False,False,False,False,True,*C(*)C(=O)OC
+114,Poly(dipropyl fumarate),False,False,*C(*)C(=O)OCCC,False,False,False,False,False,False,True,*C(*)C(=O)OCCC
+116,Poly(1-chloromethyl)ethylene oxide),False,False,*CC(*)OCC,False,True,False,False,True,False,False,*CC(*)OCC
+117,Poly(epichlorohydrin),False,False,*CC(C)O*,False,True,False,False,True,False,False,*CC(C)O*
+118,"Poly(ethylene glycol), PEG",False,False,*CCO*,False,False,False,False,False,False,True,*CCO*
+119,"Poly(propylene glycol), PPG",False,False,*CC(C)O*,False,False,False,False,True,False,False,*CC(C)O*
+120,"Poly(tetrahydrofuran), PTHF, PTMG",False,False,*CCCCO*,False,False,False,False,False,False,True,*CCCCO*
+121,Poly(trimethylene glycol),False,False,*CCOCO*,False,False,False,False,False,False,True,*CCOCO*
+122,"Polyacetal, Poly(methylene oxide), POM",False,False,*CO*,False,False,False,False,False,False,True,*CO*
+123,"Poly(dimethyl itaconate), PDMI",False,False,*CC(*)(CC(=O)OC)C(=O)OC,False,False,False,False,False,False,True,*CC(*)(CC(=O)OC)C(=O)OC
+124,Poly[di(n-propyl) itaconate],False,False,*CC(*)(CC(=O)OCCC)C(=O)OCCC,False,False,False,False,False,False,True,*CC(*)(CC(=O)OCCC)C(=O)OCCC
+125,"Poly(ethyleneketone), PEK",False,False,*CC(*)C(C)=O,False,False,False,False,True,True,False,*CC(*)C(C)=O
+126,poly[(prop-1-ene)-alt-(carbon monooxide)],False,False,*CCCC(*)O,False,False,False,False,False,False,True,*CCCC(*)O
+127,Poly(1-(Diethylamino)ethyl methacrylate),False,False,*CC(*)(C)C(=O)OCCN(CC)CC,False,False,False,True,False,False,True,*CC(*)(C)C(=O)OCCN(CC)CC
+128,Poly(1-(Dimethylamino)ethyl methacrylate),False,False,*CC(*)(C)C(=O)OCCN(C)C,False,False,False,True,False,False,True,*CC(*)(C)C(=O)OCCN(C)C
+129,"Poly(2-hydroxyethyl methacrylate), PHEMA",False,False,*CC(*)(C)C(=O)OCCO,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCCO
+130,Poly(2-hydroxypropyl methacrylate),False,False,*CC(*)(C)C(=O)OCC(C)O,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCC(C)O
+131,Poly(2-phenylethyl methacrylate),False,False,*CC(*)(C)C(=O)OCCc1ccccc1,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCCc1ccccc1
+132,"Poly(2,2,2-trifluoroethyl methacrylate)",False,False,*CC(*)(C)C(=O)OCC(F)(F)F,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCC(F)(F)F
+133,"Poly(2,2,3,3-tetrafluoropropyl methacrylate)",False,False,*CC(*)(C)C(=O)OCC(F)(F)C(F)F,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCC(F)(F)C(F)F
+134,Poly(4-tert-butylcyohexyl methacrylate),False,False,*CC(*)(C)C(=O)OC1CCC(C(C)(C)C)CC1,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OC1CCC(C(C)(C)C)CC1
+135,Poly(benzyl methacrylate),False,False,*CC(*)(C)C(=O)OCc1ccccc1,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCc1ccccc1
+136,Poly(butyl methacrylate),False,False,*CC(*)(C)C(=O)OCCCC,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCCCC
+137,Poly(cyohexyl methacrylate),False,False,*CC(*)(C)C(=O)OC1CCCCC1,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OC1CCCCC1
+138,Poly(decyl methacrylate),False,False,*CC(*)(C)C(=O)OCCCCCCCCCC,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCCCCCCCCCC
+139,Poly(dodecyl methacrylate),False,False,*CC(*)(C)C(=O)OCCCCCCCCCCCC,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCCCCCCCCCCCC
+140,"Poly(ethyl methacrylate), PEMA",False,False,*CC(*)(C)C(=O)OCC,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCC
+141,Poly(glycidyl methacrylate),False,False,*CC(*)(C)C(=O)OCC1CO1,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCC1CO1
+142,Poly(hexadecyl methacrylate),False,False,*CC(*)(C)C(=O)OCCCCCC,False,False,False,False,True,False,False,*CC(*)(C)C(=O)OCCCCCC
+143,Poly(hexyl methacrylate),False,False,*CC(*)(C)C(=O)OCCCCCC,False,False,False,False,True,False,False,*CC(*)(C)C(=O)OCCCCCC
+144,Poly(isobornyl methacrylate),False,False,*CC(*)(C)C(=O)OC1CC2CCC1(C)C2(C)C,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OC1CC2CCC1(C)C2(C)C
+145,Poly(isobutyl methacrylate),False,False,*CC(*)(C)C(=O)OCC(C)C,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCC(C)C
+146,Poly(isodecyl methacrylate),False,False,*CC(*)(C)C(=O)OCCCCCCCC(C)C,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCCCCCCCC(C)C
+147,Poly(isopropyl methacrylate),False,False,*CC(*)(C)C(=O)OC(C)C,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OC(C)C
+148,"Poly(methacrylic acid), PMAA",False,False,*CC(*)(C)C(=O)O,False,False,False,False,False,False,True,*CC(*)(C)C(=O)O
+149,"Poly(methyl methacrylate), PMMA",False,False,*CC(*)(C)C(=O)OC,False,False,False,False,True,False,False,*CC(*)(C)C(=O)OC
+150,Poly(neopentyl methacrylate),False,False,*CC(*)(C)C(=O)OC,False,False,False,False,True,False,False,*CC(*)(C)C(=O)OC
+151,Poly(octadecyl methacrylate),False,False,*CC(*)(C)C(=O)OCCCCCCCCCCCCCCCCCC,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCCCCCCCCCCCCCCCCCC
+152,Poly(octyl methacrylate),False,False,*CC(*)(C)C(=O)OCCCCCCCC,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCCCCCCCC
+153,Poly(pentyl methacrylate),False,False,*CC(*)(C)C(=O)OCCCCC,False,False,False,False,True,False,False,*CC(*)(C)C(=O)OCCCCC
+154,Poly(phenyl methacrylate),False,False,*CC(*)(C)C(=O)OCCCCC,False,False,False,False,True,False,False,*CC(*)(C)C(=O)OCCCCC
+155,Poly(propyl methacrylate),False,False,*CC(*)(C)C(=O)OCCC,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCCC
+156,Poly(tert-butyl methacrylate),False,False,*CC(*)(C)C(=O)OC(C)(C)C,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OC(C)(C)C
+157,Poly(tetradecyl methacrylate),False,False,*CC(*)(C)C(=O)OCCCCCCCCCCCCCC,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCCCCCCCCCCCCCC
+158,Poly(tetrahydrofurfuryl methacrylate),False,False,*CC(*)(C)C(=O)OCC1CCCO1,False,False,False,False,False,False,True,*CC(*)(C)C(=O)OCC1CCCO1
+159,"Poly(acrylonitrile), PAN",False,False,*CC(*)C#N,False,False,False,False,False,False,True,*CC(*)C#N
+160,Poly(methacrylonitrile),False,False,*CC(*)(C)C#N,False,False,False,False,False,False,True,*CC(*)(C)C#N
+161,Poly(2-chloro-p-xylylene),False,False,*CCc1ccc(*)cc1,False,True,False,False,True,False,False,*CCc1ccc(*)cc1
+162,"Poly(p-phenylene), PPP",False,False,*c1ccc(*)cc1,False,False,False,False,False,False,True,*c1ccc(*)cc1
+163,Poly(p-xylene),False,False,*CCc1ccc(*)cc1,False,False,False,False,True,False,False,*CCc1ccc(*)cc1
+164,"Poly(1,4-phenyl ether), PPE",False,False,*Oc1ccc(*)cc1,False,False,False,False,False,False,True,*Oc1ccc(*)cc1
+165,"Poly(2,6-dimethyl-p-phenylene oxide), PPO",False,False,*Oc1c(C)cc(*)cc1C,False,False,False,False,False,False,True,*Oc1c(C)cc(*)cc1C
+166,"Poly(2,6-diphenyl-p-phenylene oxide)",False,False,*Oc1c(-c2ccccc2)cc(*)cc1-c1ccccc1,False,False,False,False,False,False,True,*Oc1c(-c2ccccc2)cc(*)cc1-c1ccccc1
+167,Poly(2-methoxystyrene),False,False,*CC(*)c1ccccc1OC,False,False,False,False,False,False,True,*CC(*)c1ccccc1OC
+168,Poly(2-methylstyrene),False,False,*CC(*)c1ccccc1C,False,False,False,False,False,False,True,*CC(*)c1ccccc1C
+169,Poly(3-methylstyrene),False,False,*CC(*)c1cccc(C)c1,False,False,False,False,False,False,True,*CC(*)c1cccc(C)c1
+170,Poly(4-ethylstyrene),False,False,*CC(*)c1ccc(CC)cc1,False,False,False,False,True,False,False,*CC(*)c1ccc(CC)cc1
+171,Poly(4-isopropylstyrene),False,False,*CC(*)c1ccc(CC)cc1,False,False,False,False,True,False,False,*CC(*)c1ccc(CC)cc1
+172,Poly(4-methoxy-2-methylstyrene),False,False,*CC(*)c1ccc(OC)cc1C,False,False,False,False,False,False,True,*CC(*)c1ccc(OC)cc1C
+173,Poly(4-methoxystyrene),False,False,*CC(*)c1ccc(OC)cc1,False,False,False,False,False,False,True,*CC(*)c1ccc(OC)cc1
+174,Poly(4-methylstyrene),False,False,*CC(*)c1ccc(C)cc1,False,False,False,False,False,False,True,*CC(*)c1ccc(C)cc1
+175,Poly(4-phenylstyrene),False,False,*CC(*)c1ccc(-c2ccccc2)cc1,False,False,False,False,False,False,True,*CC(*)c1ccc(-c2ccccc2)cc1
+176,Poly(4-tert-butylstyrene),False,False,*CC(*)c1ccc(C(C)(C)C)cc1,False,False,False,False,False,False,True,*CC(*)c1ccc(C(C)(C)C)cc1
+177,"Poly(a-methylstyrene), PaMS",False,False,*CC(*)(C)c1ccccc1,False,False,False,False,False,False,True,*CC(*)(C)c1ccccc1
+178,"Polystyrene, PS",False,False,*CC(*)c1ccccc1,False,False,False,False,True,False,False,*CC(*)c1ccccc1
+179,Poly(2-chlorostyrene),False,False,*CC(*)c1ccccc1,False,True,False,False,True,False,False,*CC(*)c1ccccc1
+180,Poly(4-bromostyrene),False,False,*CC(*)c1ccc(Br)cc1,False,False,False,False,False,False,True,*CC(*)c1ccc(Br)cc1
+181,Poly(4-chlorostyrene),False,False,*CC(*)c1ccccc1,False,True,False,False,True,False,False,*CC(*)c1ccccc1
+182,Poly(4-fluorostyrene),False,False,*CC(*)c1ccc(F)cc1,False,False,False,False,False,False,True,*CC(*)c1ccc(F)cc1
+184,"Poly(1,4-phenylene ether ether sulfone), PEE",False,False,*Oc1ccc(Oc2ccc(S(=O)(=O)c3ccc(*)cc3)cc2)cc1,False,False,False,False,False,False,True,*Oc1ccc(Oc2ccc(S(=O)(=O)c3ccc(*)cc3)cc2)cc1
+185,"Poly(1,4-phenylene ether-sulfone), PES",False,False,*Oc1ccc(S(=O)(=O)c2ccc(*)cc2)cc1,False,False,False,False,False,False,True,*Oc1ccc(S(=O)(=O)c2ccc(*)cc2)cc1
+188,"Poly(1,4-phenylene sulfide), PPS",False,False,*Sc1ccc(*)cc1,False,False,False,False,False,False,True,*Sc1ccc(*)cc1
+189,Poly(ethylene sulfide),False,False,*CCS*,False,False,False,False,False,False,True,*CCS*
+190,"Poly(propylene sulfide), PPS",False,False,*CC(C)S*,False,False,False,False,False,False,True,*CC(C)S*
+191,"Poly[(ethylene glycol)-alt-(hexamethylene diisocyanate)],PEG 50 - HMDI",False,False,*CCOC(=O)NCCCCCCNC(=O)O*,False,False,False,False,False,False,True,*CCOC(=O)NCCCCCCNC(=O)O*
+193,"Poly(vinyl alcohol), PVOH, PVA",False,False,*CC(*)O,False,False,False,False,False,False,True,*CC(*)O
+194,"Poly(4-hydroxystyrene), PVAc, PVA",False,False,*CC(*)c1ccc(O)cc1,False,False,False,False,False,False,True,*CC(*)c1ccc(O)cc1
+195,"Poly(vinyl acetate), PVAc, PVA",False,False,*CC(*)OC(C)=O,False,False,False,False,False,False,True,*CC(*)OC(C)=O
+196,Poly(vinyl benzoate),False,False,*CC(*)OC(=O)c1ccccc1,False,False,False,False,False,False,True,*CC(*)OC(=O)c1ccccc1
+197,"Poly(vinyl butyrate), PVB",False,False,*CC(*)OC(=O)CCC,False,False,False,False,False,False,True,*CC(*)OC(=O)CCC
+198,Poly(vinyl formate),False,False,*CC(*)OC=O,False,False,False,False,False,False,True,*CC(*)OC=O
+199,Poly(vinyl propionate),False,False,*CC(*)OC(=O)CC,False,False,False,False,False,False,True,*CC(*)OC(=O)CC
+200,Poly(vinyl stearate),False,False,*CC(*)OC(=O)CCCCCCCCCCCCCCCCC,False,False,False,False,False,False,True,*CC(*)OC(=O)CCCCCCCCCCCCCCCCC
+201,Poly(butyl vinyl ether),False,False,*CC(*)OCCCC,False,False,False,False,False,False,True,*CC(*)OCCCC
+202,Poly(ethyl vinyl ether),False,False,*CC(*)OCC,False,False,False,False,True,False,False,*CC(*)OCC
+203,Poly(hexyl vinyl ether),False,False,*CC(*)OCCCCCC,False,False,False,False,False,False,True,*CC(*)OCCCCCC
+204,Poly(isobutyl vinyl  ether),False,False,*CC(*)OCC(C)C,False,False,False,False,False,False,True,*CC(*)OCC(C)C
+205,Poly(isopropyl vinyl ether),False,False,*CC(*)OC(C)C,False,False,False,False,True,True,False,*CC(*)OC(C)C
+206,Poly(methyl vinyl ether),False,False,*CC(*)OC,False,False,False,False,False,False,True,*CC(*)OC
+207,Poly(octyl vinyl ether),False,False,*CC(*)OCCCCCCCC,False,False,False,False,False,False,True,*CC(*)OCCCCCCCC
+208,Poly(propyl vinyl ether),False,False,*CC(*)OC(C)C,False,False,False,False,True,True,False,*CC(*)OC(C)C
+210,Poly(vinyl butyral),False,False,*CC1CC(*)OC(CCC)O1,False,False,False,False,False,False,True,*CC1CC(*)OC(CCC)O1
+211,Poly(4-chlorophenyl vinyl ketone),False,False,*CC(*)C(=O)c1ccccc1,False,True,False,False,True,False,False,*CC(*)C(=O)c1ccccc1
+212,Poly(methyl isopropenyl ketone),False,False,*CC(*)(C)C(C)=O,False,False,False,False,False,False,True,*CC(*)(C)C(C)=O
+213,Poly(phenyl vinyl ketone),False,False,*CC(*)C(=O)c1ccccc1,False,False,False,False,True,False,False,*CC(*)C(=O)c1ccccc1
+214,Poly(vinyl ethyl ketone),False,False,*CC(*)C(=O)CC,False,False,False,False,False,False,True,*CC(*)C(=O)CC
+215,Poly(vinyl methyl ketone),False,False,*CC(*)C(C)=O,False,False,False,False,True,True,False,*CC(*)C(C)=O
+216,Poly(butyl vinyl thioether),False,False,*CC(*)SCCCC,False,False,False,False,False,False,True,*CC(*)SCCCC
+217,Poly(ethyl vinyl thioether),False,False,*CC(*)SCC,False,False,False,False,False,False,True,*CC(*)SCC
+218,Poly(methyl vinyl thioether),False,False,*CC(*)SC,False,False,False,False,False,False,True,*CC(*)SC
+219,Poly(vinyl phenyl sulfide),False,False,*CC(*)Sc1ccccc1,False,False,False,False,False,False,True,*CC(*)Sc1ccccc1

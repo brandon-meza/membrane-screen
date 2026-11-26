@@ -1,0 +1,74 @@
+{
+  "files": {
+    "Dataset.csv": "df0fc3a5ca477f394291985d3f036c76b29f698d35eabdcc9f495ef8f28a8c2f",
+    "graphs.csv": "d1e9d96731c33c3db1a2e485cdfab95bda7a238cd83f4cb30bfbff9f9ae02117",
+    "Gas_Permeability_ML_Pipeline.ipynb": "e1484922ee7b106dcbf09e48439c05bbf8c54adc0fe1f18b18be8d781a25c2eb",
+    "README.pdf": "f384d2fca7ed3e129767aa2ceccc9b0c357c005d1fc118b69a7824c9d9d282c3"
+  },
+  "n_polymers": 204,
+  "n_columns": 15,
+  "item_unique": 204,
+  "item_min": 1,
+  "item_max": 219,
+  "labels_present": {
+    "He (Barrer)": 204,
+    "H2": 204,
+    "CO2": 204,
+    "N2": 204,
+    "O2": 204,
+    "CH4": 203
+  },
+  "co2_min_barrer": 2e-06,
+  "co2_min_polymer": "Poly(vinyl alcohol), PVOH, PVA",
+  "co2_max_barrer": 500.0,
+  "co2_max_polymer": "Poly(1,4-phenyl ether), PPE",
+  "co2_log10_range": 8.397940008672037,
+  "tm_present": 51,
+  "tg_present": 204,
+  "category_counts": {
+    "Amorphous": 162,
+    "Semi-crystalline": 42
+  },
+  "category_trailing_space_raw": 2,
+  "family_counts": {
+    "Other": 72,
+    "Acrylic": 54,
+    "Polyolefin": 22,
+    "Polystyrene": 17,
+    "Polyester": 12,
+    "Polyamide": 8,
+    "Phenolic": 7,
+    "Fluoropolymer": 6,
+    "Polyvinyl": 3,
+    "Polysulfone": 2,
+    "Polyacetal": 1
+  },
+  "spectra_rows": 860,
+  "spectra_unique_keys": 860,
+  "spectra_key_min": 1,
+  "spectra_key_max": 862,
+  "polymers_with_spectra": 131,
+  "spectra_per_polymer_min": 1,
+  "spectra_per_polymer_median": 4.0,
+  "spectra_per_polymer_max": 42,
+  "graphs_items_not_in_dataset": [
+    85,
+    187
+  ],
+  "spectra_rows_for_missing_items": 6,
+  "spectra_files_in_archive": 0,
+  "flags": {
+    "smiles_empty": 1,
+    "smiles_unparseable": 7,
+    "not_repeat_unit": 10,
+    "chlorine_missing": 12,
+    "empty_branch": 6,
+    "atoms_column_mismatch": 59,
+    "shared_smiles": 29,
+    "shared_smiles_same_co2": 8
+  },
+  "shared_smiles_groups": 14,
+  "structure_ok": 158,
+  "structure_failed": 46,
+  "parseable_repeat_or_not": 196
+}

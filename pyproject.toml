@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memscreen"
+version = "0.1.0"
+description = "Polymer CO2-permeability screening from pre-measurement data, evaluated by polymer and by chemical family"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = ["numpy", "pandas", "scikit-learn", "rdkit", "matplotlib", "scipy"]
+
+[project.scripts]
+membrane-screen = "memscreen.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
