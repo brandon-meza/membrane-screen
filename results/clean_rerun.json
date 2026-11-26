@@ -1,12 +1,13 @@
 {
-  "checked_at": "2026-11-26T17:05:23+09:00",
+  "checked_at": "2026-11-26T17:40:49+09:00",
+  "commit_checked": "c116e95",
   "procedure": [
     "git clone of this repository into an empty directory",
     "conda/micromamba environment created from environment.yml",
     "pip install --no-deps -e .",
     "membrane-screen fetch; membrane-screen audit; pytest -q; membrane-screen run; membrane-screen report"
   ],
-  "benchmark_seconds": 1876.0,
+  "benchmark_seconds": 1876.1,
   "files_compared": [
     "results/audit.json",
     "results/audit_flags.csv",
@@ -28,6 +29,5 @@
     "README.md"
   ],
   "different": [],
-  "all_identical": true,
-  "stale": "superseded: the metrics code changed after this check; a fresh check is run below"
+  "all_identical": true
 }
