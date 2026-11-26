@@ -80,4 +80,6 @@ structure (SMILES), the glass transition temperature Tg, the morphology category
   tested on their error path and on the spectrum-to-polymer mapping only. No substitute spectra are generated.
 
 ## Change log
-- (none yet)
+- 2026-11-26, after the smoke test (2 repeats, not reported), before the full run: the Spearman correlation of the
+  median baseline is reported as undefined. It predicts one constant per fold, so a rank correlation of it carries no
+  information. Reporting fix only; no model, split or metric definition changed.

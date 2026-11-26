@@ -24,7 +24,10 @@ def _mae(y, p):
 
 
 def _rho(y, p):
-    return float(spearmanr(y, p).statistic) if np.std(p) > 0 else 0.0
+    """Spearman correlation; undefined (nan) when the predictions are constant (median baseline)."""
+    if np.unique(p).size < 2 or np.unique(y).size < 2:
+        return float("nan")
+    return float(spearmanr(y, p).statistic)
 
 
 def _r2(y, p):
@@ -43,7 +46,7 @@ def _boot(y, p, seed=0):
         i = rng.integers(0, n, n)
         m[b], r[b] = _mae(y[i], p[i]), _rho(y[i], p[i])
     return {"mae_ci": [float(np.percentile(m, 2.5)), float(np.percentile(m, 97.5))],
-            "spearman_ci": [float(np.percentile(r, 2.5)), float(np.percentile(r, 97.5))]}
+            "spearman_ci": [float(np.nanpercentile(r, 2.5)), float(np.nanpercentile(r, 97.5))]}
 
 
 def _paired(y, pa, pb, seed=0):
@@ -54,6 +57,16 @@ def _paired(y, pa, pb, seed=0):
     bs = np.array([da[rng.integers(0, n, n)].mean() for _ in range(N_BOOT)])
     return {"mae_diff": float(da.mean()), "ci": [float(np.percentile(bs, 2.5)), float(np.percentile(bs, 97.5))],
             "n": int(n)}
+
+
+def _blank_spearman(v):
+    """The median baseline predicts one constant per fold; a rank correlation of it is meaningless."""
+    if isinstance(v, dict):
+        for k in list(v):
+            if k.startswith("spearman"):
+                v[k] = None
+            else:
+                _blank_spearman(v[k])
 
 
 def repeat_avg(df: pd.DataFrame) -> pd.DataFrame:
@@ -151,6 +164,9 @@ def compute_all(results_dir: pathlib.Path, tag: str = "", n_random: int = 10_000
         w = avg.sort_values("abs_err", ascending=False).iloc[0]
         out["failure_case"] = {"Item": int(w["Item"]), "family": w["family"], "y_log10": float(w["y"]),
                                "pred_log10": float(w["pred"]), "abs_err": float(w["abs_err"])}
+    for k, v in out["metrics"].items():
+        if k.split("/")[2] == "baseline":
+            _blank_spearman(v)
     (results_dir / f"metrics{tag}.json").write_text(json.dumps(out, indent=2) + "\n")
     return out
 
