@@ -147,7 +147,8 @@ def compute_all(results_dir: pathlib.Path, tag: str = "", n_random: int = 10_000
                 continue
             for other in ("baseline", "rf_F1"):
                 if other in avg:
-                    j = avg[MAIN].join(avg[other], rsuffix="_o", how="inner")
+                    j = avg[MAIN].merge(avg[other], left_index=True, right_index=True, how="inner",
+                                        suffixes=("", "_o"), validate="one_to_one")
                     out["paired"][f"{st}/{sch}/{MAIN}_vs_{other}"] = _paired(j["y"].to_numpy(), j["pred"].to_numpy(),
                                                                             j["pred_o"].to_numpy())
     # controls
@@ -156,6 +157,19 @@ def compute_all(results_dir: pathlib.Path, tag: str = "", n_random: int = 10_000
         rhos = [_rho(g["y"].to_numpy(), g["pred"].to_numpy()) for _, g in sh.groupby("repeat")]
         out["controls"]["shuffled_labels_S1_spearman_mean"] = float(np.mean(rhos))
         out["controls"]["shuffled_labels_S1_spearman_per_repeat"] = [float(x) for x in rhos]
+    # shrinkage toward the middle: slope of a line fitted to (observed, predicted), and the two tails
+    m1 = oof[(oof["set"] == "main") & (oof["scheme"] == "S1") & (oof["config"] == MAIN)]
+    if len(m1):
+        a = repeat_avg(m1)
+        y, p_ = a["y"].to_numpy(), a["pred"].to_numpy()
+        slope, intercept = np.polyfit(y, p_, 1)
+        lo, hi = a[a["y"] < -1], a[a["y"] > 2]
+        out["shrinkage"] = {
+            "slope_pred_on_observed": float(slope), "intercept": float(intercept),
+            "n_observed_below_minus1": int(len(lo)),
+            "of_those_over_predicted": int((lo["pred"] > lo["y"]).sum()),
+            "n_observed_above_2": int(len(hi)),
+            "of_those_under_predicted": int((hi["pred"] < hi["y"]).sum())}
     # failure case
     m1 = oof[(oof["set"] == "main") & (oof["scheme"] == "S1") & (oof["config"] == MAIN)]
     if len(m1):

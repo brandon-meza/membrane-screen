@@ -84,6 +84,13 @@ def tables(m: dict, audit: dict, sel: pd.DataFrame) -> str:
           "|---|---|---|---|"]
     for k, v in m["conformal"].items():
         L.append(f"| {k} | {_f(100 * v['coverage'], 0)}% | {_f(v['median_width'])} | {v['n']} |")
+    sh = m.get("shrinkage")
+    if sh:
+        L += ["", "### Shrinkage toward the middle (S1, main model)", "",
+              f"A line fitted to (observed, predicted) has slope {_f(sh['slope_pred_on_observed'])}; a perfect model "
+              f"would give 1.0. Of the {sh['n_observed_below_minus1']} polymers below -1 log10 Barrer, "
+              f"{sh['of_those_over_predicted']} are predicted too high; of the {sh['n_observed_above_2']} above "
+              f"2 log10 Barrer, {sh['of_those_under_predicted']} are predicted too low.", ""]
     c = m["controls"]
     if c:
         L += ["", f"Shuffled-label control (S1, main model): mean Spearman {_f(c['shuffled_labels_S1_spearman_mean'])}."]

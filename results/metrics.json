@@ -778,5 +778,13 @@
     "y_log10": -5.69897,
     "pred_log10": -0.761354,
     "abs_err": 4.937616
+  },
+  "shrinkage": {
+    "slope_pred_on_observed": 0.43283335906243925,
+    "intercept": 0.39639988903226503,
+    "n_observed_below_minus1": 11,
+    "of_those_over_predicted": 11,
+    "n_observed_above_2": 18,
+    "of_those_under_predicted": 18
   }
 }

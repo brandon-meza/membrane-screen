@@ -28,5 +28,6 @@
     "README.md"
   ],
   "different": [],
-  "all_identical": true
+  "all_identical": true,
+  "stale": "superseded: the metrics code changed after this check; a fresh check is run below"
 }

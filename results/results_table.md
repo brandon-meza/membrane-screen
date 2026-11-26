@@ -78,5 +78,10 @@ Per held-out family (main set, main model):
 | sensitivity/S1/rf_F3 | 91% | 2.82 | 1960 |
 | sensitivity/S2/rf_F3 | 92% | 2.70 | 162 |
 
+### Shrinkage toward the middle (S1, main model)
+
+A line fitted to (observed, predicted) has slope 0.43; a perfect model would give 1.0. Of the 11 polymers below -1 log10 Barrer, 11 are predicted too high; of the 18 above 2 log10 Barrer, 18 are predicted too low.
+
+
 Shuffled-label control (S1, main model): mean Spearman 0.03.
 Largest error (S1, main model): Item 193 (Other), observed -5.70, predicted -0.76 log10 Barrer.

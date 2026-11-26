@@ -139,6 +139,11 @@ Per held-out family (main set, main model):
 | sensitivity/S1/rf_F3 | 91% | 2.82 | 1960 |
 | sensitivity/S2/rf_F3 | 92% | 2.70 | 162 |
 
+### Shrinkage toward the middle (S1, main model)
+
+A line fitted to (observed, predicted) has slope 0.43; a perfect model would give 1.0. Of the 11 polymers below -1 log10 Barrer, 11 are predicted too high; of the 18 above 2 log10 Barrer, 18 are predicted too low.
+
+
 Shuffled-label control (S1, main model): mean Spearman 0.03.
 Largest error (S1, main model): Item 193 (Other), observed -5.70, predicted -0.76 log10 Barrer.
 <!-- END RESULTS -->
@@ -160,10 +165,10 @@ All statements below refer to the generated tables above (main set unless stated
 4. **The prediction intervals are honest but wide.** Coverage of the 90% split-conformal intervals is close to
    nominal under both schemes, including family shift, but the intervals span more than two orders of magnitude.
    They are good for "is this polymer worth a measurement", not for a single permeability value.
-5. **Predictions shrink toward the middle.** In the parity plot, every polymer with very low permeability is
-   predicted too high. The largest error is poly(vinyl alcohol), the lowest value in the table by about three
-   orders of magnitude, so
-   the model never sees a training polymer anywhere near it.
+5. **Predictions shrink toward the middle.** The fitted slope of predicted on observed is well below one, and
+   every polymer in the low tail is predicted too high while every one in the high tail is predicted too low
+   (shrinkage table above). The largest single error is poly(vinyl alcohol): it is the lowest value in the table
+   by about three orders of magnitude, so no training polymer is anywhere near it.
 6. **The structure errors matter.** With the flagged rows included (sensitivity set), the advantage over the
    baseline for a new family shrinks to the edge of zero. The two sets contain different polymers, so this is a
    warning sign, not a paired measurement.
