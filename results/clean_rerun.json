@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-11-26T17:40:49+09:00",
+  "commit_checked": "c116e95",
+  "procedure": [
+    "git clone of this repository into an empty directory",
+    "conda/micromamba environment created from environment.yml",
+    "pip install --no-deps -e .",
+    "membrane-screen fetch; membrane-screen audit; pytest -q; membrane-screen run; membrane-screen report"
+  ],
+  "benchmark_seconds": 1876.1,
+  "files_compared": [
+    "results/audit.json",
+    "results/audit_flags.csv",
+    "results/oof_predictions.csv",
+    "results/metrics.json",
+    "results/selection.csv",
+    "results/results_table.md",
+    "docs/DATA_MANIFEST.md",
+    "README.md"
+  ],
+  "identical": [
+    "results/audit.json",
+    "results/audit_flags.csv",
+    "results/oof_predictions.csv",
+    "results/metrics.json",
+    "results/selection.csv",
+    "results/results_table.md",
+    "docs/DATA_MANIFEST.md",
+    "README.md"
+  ],
+  "different": [],
+  "all_identical": true
+}
