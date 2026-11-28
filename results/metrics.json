@@ -503,20 +503,20 @@
     },
     "sensitivity/S2/baseline": {
       "named_families": {
-        "mae": 0.8030322827956988,
+        "mae": 0.8081900247311827,
         "spearman": null,
-        "r2": -0.20308910007917746,
+        "r2": -0.21754276237607395,
         "n": 93,
         "mae_ci": [
-          0.6979699690591396,
-          0.9107597141397847
+          0.700508017392473,
+          0.9160356298387097
         ],
         "spearman_ci": null
       },
       "Acrylic": {
-        "mae": 0.9028938703703704,
+        "mae": 0.9054242407407408,
         "spearman": null,
-        "r2": -0.4673581431734972,
+        "r2": -0.47508785713143786,
         "n": 54
       },
       "Other": {
@@ -526,9 +526,9 @@
         "n": 69
       },
       "Polyolefin": {
-        "mae": 0.7750519545454545,
+        "mae": 0.7906442272727272,
         "spearman": null,
-        "r2": -0.03206728543527304,
+        "r2": -0.06865138332620502,
         "n": 22
       },
       "Polystyrene": {
@@ -540,35 +540,35 @@
     },
     "sensitivity/S2/rf_F3": {
       "named_families": {
-        "mae": 0.7147908450537633,
-        "spearman": 0.4826027134214908,
-        "r2": -0.02818382769030081,
+        "mae": 0.7481318022580643,
+        "spearman": 0.43615025305690963,
+        "r2": -0.0836158068030215,
         "n": 93,
         "mae_ci": [
-          0.6085659123360215,
-          0.8210582792849459
+          0.6416914368817204,
+          0.8561417826290323
         ],
         "spearman_ci": [
-          0.3064477827607412,
-          0.6221319852911107
+          0.2518747069704313,
+          0.5889351396643814
         ]
       },
       "Acrylic": {
-        "mae": 0.7443825938888889,
-        "spearman": 0.6606179652041593,
-        "r2": -0.036144839666978346,
+        "mae": 0.7834674166666666,
+        "spearman": 0.6648876410136615,
+        "r2": -0.11436798036685669,
         "n": 54
       },
       "Other": {
-        "mae": 0.7831835594202898,
-        "spearman": 0.631288545642822,
-        "r2": 0.20217212334198587,
+        "mae": 0.7801099927536232,
+        "spearman": 0.6361302759216871,
+        "r2": 0.2297320306225149,
         "n": 69
       },
       "Polyolefin": {
-        "mae": 0.8066949645454546,
-        "spearman": 0.14915256617711675,
-        "r2": -0.2650478532027529,
+        "mae": 0.8517008095454544,
+        "spearman": 0.10677967805861767,
+        "r2": -0.3059461853514902,
         "n": 22
       },
       "Polystyrene": {
@@ -621,10 +621,10 @@
       "n": 196
     },
     "sensitivity/S2/rf_F3_vs_baseline": {
-      "mae_diff": -0.08824143774193546,
+      "mae_diff": -0.06005822247311826,
       "ci": [
-        -0.16592810039784944,
-        -0.003726820381720529
+        -0.13719092865860213,
+        0.02370147196236559
       ],
       "n": 93
     }
@@ -655,28 +655,28 @@
       "mean_score_minus_random": 0.9647087305959998
     },
     "main/S2/rf_F1": {
-      "n_pools": 4,
-      "median_percentile": 28.71,
-      "share_pools_above_median_random": 0.25,
-      "mean_hits_top_fifth": 0.75,
-      "mean_expected_hits": 1.0860745614035088,
-      "mean_score_minus_random": -0.15674178420649998
+      "n_pools": 3,
+      "median_percentile": 30.4,
+      "share_pools_above_median_random": 0.3333333333333333,
+      "mean_hits_top_fifth": 0.3333333333333333,
+      "mean_expected_hits": 1.0972222222222223,
+      "mean_score_minus_random": -0.011353233755333314
     },
     "main/S2/rf_F3": {
-      "n_pools": 4,
-      "median_percentile": 77.31,
-      "share_pools_above_median_random": 0.75,
-      "mean_hits_top_fifth": 1.25,
-      "mean_expected_hits": 1.0860745614035088,
-      "mean_score_minus_random": 0.45800221579350014
+      "n_pools": 3,
+      "median_percentile": 56.53,
+      "share_pools_above_median_random": 0.6666666666666666,
+      "mean_hits_top_fifth": 0.6666666666666666,
+      "mean_expected_hits": 1.0972222222222223,
+      "mean_score_minus_random": 0.1699725662446668
     },
     "main/S2/ridge_F3": {
-      "n_pools": 4,
-      "median_percentile": 80.915,
+      "n_pools": 3,
+      "median_percentile": 70.65,
       "share_pools_above_median_random": 1.0,
-      "mean_hits_top_fifth": 2.0,
-      "mean_expected_hits": 1.0860745614035088,
-      "mean_score_minus_random": 0.48030041579349997
+      "mean_hits_top_fifth": 1.6666666666666667,
+      "mean_expected_hits": 1.0972222222222223,
+      "mean_score_minus_random": 0.2522948329113333
     },
     "sensitivity/S1/rf_F3": {
       "n_pools": 50,
@@ -687,33 +687,33 @@
       "mean_score_minus_random": 1.03951850439808
     },
     "sensitivity/S2/rf_F3": {
-      "n_pools": 4,
-      "median_percentile": 91.735,
+      "n_pools": 3,
+      "median_percentile": 87.64,
       "share_pools_above_median_random": 1.0,
-      "mean_hits_top_fifth": 1.25,
-      "mean_expected_hits": 1.0864613741851594,
-      "mean_score_minus_random": 0.514764739891
+      "mean_hits_top_fifth": 1.0,
+      "mean_expected_hits": 1.110450914372483,
+      "mean_score_minus_random": 0.3855065273426666
     }
   },
   "conformal": {
     "main/S1/rf_F3": {
-      "coverage": 0.910126582278481,
-      "median_width": 2.694607015,
+      "coverage": 0.9031645569620254,
+      "median_width": 2.577731,
       "n": 1580,
       "nominal": 0.9
     },
     "main/S2/rf_F3": {
-      "coverage": 0.9015151515151515,
-      "median_width": 2.502751,
-      "n": 132,
+      "coverage": 0.8933333333333333,
+      "median_width": 2.718872,
+      "n": 75,
       "nominal": 0.9,
       "per_family": {
         "Acrylic": {
-          "coverage": 0.9375,
+          "coverage": 0.9166666666666666,
           "n": 48
         },
         "Other": {
-          "coverage": 0.8947368421052632,
+          "coverage": 0.8596491228070176,
           "n": 57
         },
         "Polyolefin": {
@@ -727,23 +727,23 @@
       }
     },
     "sensitivity/S1/rf_F3": {
-      "coverage": 0.9102040816326531,
-      "median_width": 2.819464,
+      "coverage": 0.9030612244897959,
+      "median_width": 2.78177,
       "n": 1960,
       "nominal": 0.9
     },
     "sensitivity/S2/rf_F3": {
-      "coverage": 0.9197530864197531,
-      "median_width": 2.6992615,
-      "n": 162,
+      "coverage": 0.9247311827956989,
+      "median_width": 3.004949,
+      "n": 93,
       "nominal": 0.9,
       "per_family": {
         "Acrylic": {
-          "coverage": 1.0,
+          "coverage": 0.9629629629629629,
           "n": 54
         },
         "Other": {
-          "coverage": 0.8840579710144928,
+          "coverage": 0.8405797101449275,
           "n": 69
         },
         "Polyolefin": {

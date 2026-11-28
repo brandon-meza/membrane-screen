@@ -39,14 +39,18 @@ def tables(m: dict, audit: dict, sel: pd.DataFrame) -> str:
         if not s1:
             continue
         n1 = next(iter(s1.values()))["repeat_avg"]["n"]
+        nr = next(iter(s1.values()))["n_repeats"]
         L += [f"### {title}: {n1} polymers", "",
-              "| Model | S1 MAE (log10 Barrer) [95% CI] | S1 Spearman [95% CI] | S2 MAE, named families | S2 Spearman, named families |",
+              f"S1 values are the mean over {nr} repeats (± sd across repeats); the 95% CI is a bootstrap of "
+              "polymers on the repeat-averaged predictions (docs/PROTOCOL.md).", "",
+              "| Model | S1 MAE (log10 Barrer) ± sd [95% CI] | S1 Spearman ± sd [95% CI] | S2 MAE, named families | S2 Spearman, named families |",
               "|---|---|---|---|---|"]
         for c in ORDER:
             if c not in s1:
                 continue
-            a = s1[c]["repeat_avg"]
-            row = f"| {LABEL[c]} | {_f(a['mae'])}{_ci(a['mae_ci'])} | {_f(a['spearman'])}{_ci(a['spearman_ci'])} | "
+            a, pm, sd = s1[c]["repeat_avg"], s1[c]["per_repeat_mean"], s1[c]["per_repeat_sd"]
+            row = (f"| {LABEL[c]} | {_f(pm['mae'])} ± {_f(sd['mae'])}{_ci(a['mae_ci'])} | "
+                   f"{_f(pm['spearman'])} ± {_f(sd['spearman'])}{_ci(a['spearman_ci'])} | ")
             if c in s2:
                 b = s2[c]["named_families"]
                 row += f"{_f(b['mae'])}{_ci(b['mae_ci'])} | {_f(b['spearman'])}{_ci(b['spearman_ci'])} |"
@@ -69,6 +73,7 @@ def tables(m: dict, audit: dict, sel: pd.DataFrame) -> str:
     for k, v in m["paired"].items():
         L.append(f"| {k} | {_f(v['mae_diff'], 3)} [{_f(v['ci'][0], 3)}, {_f(v['ci'][1], 3)}] | {v['n']} |")
     L += ["", "### Five-to-measure selection test", "",
+          "S2 rows cover the named families; the mixed \"Other\" pool is in the per-family table below.", "",
           "| Set / scheme / model | Pools | Median percentile vs random 5-subsets | Pools above random median | Mean picks in top fifth (chance) |",
           "|---|---|---|---|---|"]
     for k, v in m["selection_summary"].items():
@@ -96,8 +101,12 @@ def tables(m: dict, audit: dict, sel: pd.DataFrame) -> str:
         L += ["", f"Shuffled-label control (S1, main model): mean Spearman {_f(c['shuffled_labels_S1_spearman_mean'])}."]
     fc = m.get("failure_case")
     if fc:
-        L += [f"Largest error (S1, main model): Item {fc['Item']} ({fc['family']}), observed {_f(fc['y_log10'])}, "
-              f"predicted {_f(fc['pred_log10'])} log10 Barrer."]
+        line = (f"Largest error (S1, main model): Item {fc['Item']} ({fc['family']}), observed "
+                f"{_f(fc['y_log10'])}, predicted {_f(fc['pred_log10'])} log10 Barrer.")
+        if fc["Item"] == audit.get("co2_min_item"):
+            line += (f" It is {audit['co2_min_polymer']}, the lowest CO2 value in the table, "
+                     f"{_f(audit['co2_log10_gap_lowest_to_next'], 1)} orders of magnitude below the next lowest.")
+        L += [line]
     return "\n".join(L) + "\n"
 
 
@@ -106,7 +115,7 @@ def audit_block(a: dict) -> str:
     rows = [("Polymers in Dataset.csv", a["n_polymers"]), ("With a CO2 value", a["labels_present"]["CO2"]),
             ("FTIR spectrum keys in graphs.csv / polymers they cover", f"{a['spectra_rows']} / {a['polymers_with_spectra']}"),
             ("FTIR spectrum files in the deposit", a["spectra_files_in_archive"]),
-            ("Chlorine missing from the SMILES (with an empty `()` left)", f"{f['chlorine_missing']} ({f['empty_branch']})"),
+            ("Chlorine missing from the SMILES (with an empty `()` left)", f"{f['chlorine_missing']} ({a['chlorine_missing_with_empty_branch']})"),
             ("Polymers sharing one SMILES with a differently named polymer (groups)", f"{f['shared_smiles']} ({a['shared_smiles_groups']})"),
             ("SMILES empty / not parseable / not a two-ended repeat unit", f"{f['smiles_empty']} / {f['smiles_unparseable']} / {f['not_repeat_unit']}"),
             ("`Atoms` column disagrees with the SMILES", f["atoms_column_mismatch"]),

@@ -114,8 +114,11 @@ def compute_all(results_dir: pathlib.Path, tag: str = "", n_random: int = 10_000
         if "lo" in g and g["lo"].notna().any():
             gc = g[g["lo"].notna()]
             cov = ((gc["y"] >= gc["lo"]) & (gc["y"] <= gc["hi"]))
-            res = {"coverage": float(cov.mean()), "median_width": float((gc["hi"] - gc["lo"]).median()),
-                   "n": int(len(gc)), "nominal": 0.9}
+            named = (gc["fold"] != "Other") if sch == "S2" else pd.Series(True, index=gc.index)
+            # S2 summary over the named families only; "Other" is a mixed pool, reported on its own line
+            res = {"coverage": float(cov[named].mean()),
+                   "median_width": float((gc["hi"] - gc["lo"])[named].median()),
+                   "n": int(named.sum()), "nominal": 0.9}
             if sch == "S2":
                 res["per_family"] = {f: {"coverage": float(c.mean()), "n": int(len(c))}
                                      for f, c in cov.groupby(gc["fold"])}
@@ -131,6 +134,8 @@ def compute_all(results_dir: pathlib.Path, tag: str = "", n_random: int = 10_000
     sel = pd.DataFrame(sel_rows)
     sel.to_csv(results_dir / f"selection{tag}.csv", index=False, float_format="%.6g")
     for (st, sch, cfg), g in sel.groupby(["set", "scheme", "config"]):
+        if sch == "S2":   # named families only; the "Other" pool keeps its own row in selection.csv
+            g = g[g["pool"] != "Other"]
         out["selection_summary"][f"{st}/{sch}/{cfg}"] = {
             "n_pools": int(len(g)), "median_percentile": float(g["percentile"].median()),
             "share_pools_above_median_random": float((g["percentile"] > 50).mean()),
@@ -188,4 +193,6 @@ def compute_all(results_dir: pathlib.Path, tag: str = "", n_random: int = 10_000
 if __name__ == "__main__":
     import sys
     root = pathlib.Path(__file__).resolve().parents[2]
-    compute_all(root / "results", tag=sys.argv[1] if len(sys.argv) > 1 else "")
+    tag = sys.argv[1] if len(sys.argv) > 1 else ""
+    # the quick run draws 200 random subsets per pool (run.run_all), the full run 10,000
+    compute_all(root / "results", tag=tag, n_random=200 if tag == "_quick" else 10_000)

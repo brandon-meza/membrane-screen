@@ -56,8 +56,22 @@ def test_s2_train_has_no_heldout_family(tables, which):
         assert (t["family"].iloc[te] == fam).all()
         assert not (t["family"].iloc[tr] == fam).any()
         assert len(te) >= 12
+        assert not set(t["group"].iloc[tr]) & set(t["group"].iloc[te])   # no structure on both sides
         n += 1
     assert n >= 2
+
+
+def test_groups_never_missing(tables):
+    _, f, _ = tables
+    assert f["group"].notna().all() and f["group"].map(lambda g: isinstance(g, str)).all()
+
+
+@pytest.mark.parametrize("n", [5, 8, 9, 19, 100, 126])
+def test_conformal_rank_is_the_kth_smallest(n):
+    from memscreen.models import conformal_rank
+    res = np.arange(1.0, n + 1)
+    k = int(np.ceil(0.9 * (n + 1)))
+    assert conformal_rank(res, 0.1) == (float("inf") if k > n else float(k))
 
 
 @pytest.mark.parametrize("fs", list(FEATURE_SETS))

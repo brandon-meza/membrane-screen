@@ -1,11 +1,11 @@
 Item,Polymer,smiles_empty,smiles_unparseable,canonical_smiles,not_repeat_unit,chlorine_missing,empty_branch,atoms_column_mismatch,shared_smiles,shared_smiles_same_co2,structure_ok,group
-1,Poly(chlorotrifluoroethylene),False,True,,False,True,True,True,False,False,False,
-2,"Poly(vinyl chloride), PVC",False,True,,False,True,True,True,False,False,False,
+1,Poly(chlorotrifluoroethylene),False,True,,False,True,True,True,False,False,False,item:1
+2,"Poly(vinyl chloride), PVC",False,True,,False,True,True,True,False,False,False,item:2
 3,"Poly(vinyl fluoride), PVF",False,False,*CC(*)F,False,False,False,False,False,False,True,*CC(*)F
-4,"Poly(vinylidene chloride), PVDC",False,True,,False,True,True,True,False,False,False,
+4,"Poly(vinylidene chloride), PVDC",False,True,,False,True,True,True,False,False,False,item:4
 5,"Poly(vinylidene fluoride), PVDF",False,False,*CC(*)(F)F,False,False,False,False,False,False,True,*CC(*)(F)F
 6,"Teflon, PTFE",False,False,*C(*)(F)F,False,False,False,False,False,False,True,*C(*)(F)F
-7,"Polychloroprene, Neoprene",False,True,,False,True,True,True,False,False,False,
+7,"Polychloroprene, Neoprene",False,True,,False,True,True,True,False,False,False,item:7
 8,Poly(acrylamide),False,False,*CC(*)C(N)=O,False,False,False,False,False,False,True,*CC(*)C(N)=O
 9,"Poly(N,N-dimethylacrylamide)",False,False,*CC(*)C(=O)N(C)C,False,False,False,True,False,False,True,*CC(*)C(=O)N(C)C
 10,Poly(2-cyanobutyl acrylate),False,False,*CC(*)C(=O)OCC(C#N)CC,False,False,False,True,False,False,True,*CC(*)C(=O)OCC(C#N)CC
@@ -38,7 +38,7 @@ Item,Polymer,smiles_empty,smiles_unparseable,canonical_smiles,not_repeat_unit,ch
 37,Poly(1-pentene),False,False,*CC(*)CCC,False,False,False,True,True,True,False,*CC(*)CCC
 38,Poly(4-methylpent-1-ene),False,False,*CC(*)CC(C)C,False,False,False,True,False,False,True,*CC(*)CC(C)C
 39,Poly(cyohexylethene),False,False,*CC(*)C1CCCCC1,False,False,False,True,False,False,True,*CC(*)C1CCCCC1
-40,Poly(ethylene),True,False,,True,False,False,True,False,False,False,
+40,Poly(ethylene),True,False,,True,False,False,True,False,False,False,item:40
 41,Poly(isobutene),False,False,*CC(*)(C)C,False,False,False,False,False,False,True,*CC(*)(C)C
 42,Poly(propylene),False,False,*CC(*)C,False,False,False,False,False,False,True,*CC(*)C
 43,Poly[1-(tert-butyl)ethene],False,False,*CCCC(*)(C)C,False,False,False,False,False,False,True,*CCCC(*)(C)C
@@ -52,7 +52,7 @@ Item,Polymer,smiles_empty,smiles_unparseable,canonical_smiles,not_repeat_unit,ch
 52,"Poly(p-phenylene terephthalamide), Kevlar, PPTA",False,False,*Nc1ccc(NC(=O)c2ccc(C(*)=O)cc2)cc1,False,False,False,True,False,False,True,*Nc1ccc(NC(=O)c2ccc(C(*)=O)cc2)cc1
 53,"Poly(?-dodecanamide), Nylon 12",False,False,*CCCCCCCCCCCC(=O)N*,False,False,False,True,False,False,True,*CCCCCCCCCCCC(=O)N*
 54,"Poly(?-undecanamide), Nylon 11",False,False,*CCCCCCCCCCC(=O)N*,False,False,False,True,False,False,True,*CCCCCCCCCCC(=O)N*
-55,"Poly(4,4'-methylenedioxy dibenzoic anhydride)",False,True,,False,False,False,True,False,False,False,
+55,"Poly(4,4'-methylenedioxy dibenzoic anhydride)",False,True,,False,False,False,True,False,False,False,item:55
 56,"Poly(4,4'-pentamethylenedibenzoic anhydride)",False,False,*OC(=O)c1ccc(CCCCCc2ccc(C(*)=O)cc2)cc1,False,False,False,False,False,False,True,*OC(=O)c1ccc(CCCCCc2ccc(C(*)=O)cc2)cc1
 57,"Poly(4,4'-tetramethylenedibenzoic anhydride)",False,False,*OC(=O)c1ccc(CCCCc2ccc(C(*)=O)cc2)cc1,False,False,False,False,False,False,True,*OC(=O)c1ccc(CCCCc2ccc(C(*)=O)cc2)cc1
 58,Poly(isophthalic anhydride),False,False,*OC(=O)c1cccc(C(*)=O)c1,False,False,False,False,False,False,True,*OC(=O)c1cccc(C(*)=O)c1
@@ -62,7 +62,7 @@ Item,Polymer,smiles_empty,smiles_unparseable,canonical_smiles,not_repeat_unit,ch
 62,"Poly(1,5-pentylene carbonate)",False,False,*CCCCCOC(=O)O*,False,False,False,False,False,False,True,*CCCCCOC(=O)O*
 63,"Poly(1,6-hexylene carbonate)",False,False,*CCCCCCOC(=O)O*,False,False,False,False,False,False,True,*CCCCCCOC(=O)O*
 64,"Poly(1,8-octylene carbonate)",False,False,*CCCCCCCCOC(=O)O*,False,False,False,False,False,False,True,*CCCCCCCCOC(=O)O*
-65,"Poly(2,6,3',5'-tetrachloro bisphenol A carbonate)",False,True,,False,True,True,True,False,False,False,
+65,"Poly(2,6,3',5'-tetrachloro bisphenol A carbonate)",False,True,,False,True,True,True,False,False,False,item:65
 67,"Poly(4,4'-thiodiphenylene carbonate)",False,False,*Oc1ccc(Sc2ccc(OC(*)=O)cc2)cc1,False,False,False,True,False,False,True,*Oc1ccc(Sc2ccc(OC(*)=O)cc2)cc1
 68,Poly(Bisphenol A carbonate),False,False,*Oc1ccc(C(C)(C)c2ccc(OC(*)=O)cc2)cc1,False,False,False,False,False,False,True,*Oc1ccc(C(C)(C)c2ccc(OC(*)=O)cc2)cc1
 70,Poly(Bisphenol B carbonate),False,False,CCC(C)(c1ccc(O)cc1)c1ccc(OC=O)cc1,True,False,False,False,False,False,False,CCC(C)(c1ccc(O)cc1)c1ccc(OC=O)cc1
@@ -93,7 +93,7 @@ Item,Polymer,smiles_empty,smiles_unparseable,canonical_smiles,not_repeat_unit,ch
 98,Poly[(tetramethylene terephthalate),False,False,*CCCCOC(=O)c1ccc(C(=O)O*)cc1,False,False,False,False,False,False,True,*CCCCOC(=O)c1ccc(C(=O)O*)cc1
 99,Poly(Bisphenol A terephthalate),False,False,*Oc1ccc(C(C)(C)c2ccc(OC(=O)c3ccc(C(*)=O)cc3)cc2)cc1,False,False,False,True,False,False,True,*Oc1ccc(C(C)(C)c2ccc(OC(=O)c3ccc(C(*)=O)cc3)cc2)cc1
 100,Poly(tetramethyl bisphenol A terephthalate),False,False,Cc1cc(C(C)(C)c2ccc(OC(=O)c3cc(C)c(C(=O)O)cc3C)cc2C)ccc1O,True,False,False,True,False,False,False,Cc1cc(C(C)(C)c2ccc(OC(=O)c3cc(C)c(C(=O)O)cc3C)cc2C)ccc1O
-101,Poly(tetrachloro Bisphenol A terephthalate),False,True,,False,True,True,True,False,False,False,
+101,Poly(tetrachloro Bisphenol A terephthalate),False,True,,False,True,True,True,False,False,False,item:101
 102,Poly(diisopropyl Bisphenol A terephthalate),False,False,CC(C)OC(=O)c1ccc(C(=O)Oc2ccc(C(C)(C)c3ccc(OC(C)C)cc3)cc2)cc1,True,False,False,True,False,False,False,CC(C)OC(=O)c1ccc(C(=O)Oc2ccc(C(C)(C)c3ccc(OC(C)C)cc3)cc2)cc1
 103,Poly(diisobutyl Bisphenol A terephthalate),False,False,CC(C)COC(=O)c1ccc(C(=O)Oc2ccc(C(C)(C)c3ccc(OCC(C)C)cc3)cc2)cc1,True,False,False,True,False,False,False,CC(C)COC(=O)c1ccc(C(=O)Oc2ccc(C(C)(C)c3ccc(OCC(C)C)cc3)cc2)cc1
 104,Poly(Bisphenol C terephthalate),False,False,Cc1cc(C(C)(C)c2ccc(OC(=O)c3ccc(C(=O)O)cc3)c(C)c2)ccc1O,True,False,False,True,False,False,False,Cc1cc(C(C)(C)c2ccc(OC(=O)c3ccc(C(=O)O)cc3)c(C)c2)ccc1O

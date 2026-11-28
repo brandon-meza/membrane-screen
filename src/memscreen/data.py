@@ -67,11 +67,11 @@ def quality_flags(d: pd.DataFrame) -> pd.DataFrame:
     # and the rule cannot tell which, so all members are flagged.
     can = out["canonical_smiles"]
     counts = can.value_counts()
-    out["shared_smiles"] = can.map(lambda c: c is not None and counts.get(c, 0) > 1).astype(bool)
+    out["shared_smiles"] = can.map(lambda c: not pd.isna(c) and counts.get(c, 0) > 1).astype(bool)
     co2 = d[TARGET]
     same_val = []
     for i, c in enumerate(can):
-        if c is None or counts.get(c, 0) < 2:
+        if pd.isna(c) or counts.get(c, 0) < 2:
             same_val.append(False)
             continue
         others = co2[(can == c) & (out.index != i)]
@@ -80,5 +80,6 @@ def quality_flags(d: pd.DataFrame) -> pd.DataFrame:
     out["structure_ok"] = ~(out.smiles_empty | out.smiles_unparseable | out.not_repeat_unit
                             | out.chlorine_missing | out.shared_smiles)
     # Grouping key for every split: canonical SMILES when it parses, otherwise the Item id.
-    out["group"] = [c if c is not None else f"item:{i}" for c, i in zip(can, d["Item"])]
+    # (pd.isna, not `is None`: a str-dtype column stores a missing SMILES as NaN)
+    out["group"] = [f"item:{i}" if pd.isna(c) else c for c, i in zip(can, d["Item"])]
     return out

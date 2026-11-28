@@ -19,6 +19,8 @@
     "CH4": 203
   },
   "co2_min_barrer": 2e-06,
+  "co2_min_item": 193,
+  "co2_log10_gap_lowest_to_next": 2.9777236052888476,
   "co2_min_polymer": "Poly(vinyl alcohol), PVOH, PVA",
   "co2_max_barrer": 500.0,
   "co2_max_polymer": "Poly(1,4-phenyl ether), PPE",
@@ -56,7 +58,14 @@
     187
   ],
   "spectra_rows_for_missing_items": 6,
+  "deposit_files": [
+    "Dataset.csv",
+    "Gas_Permeability_ML_Pipeline.ipynb",
+    "README.pdf",
+    "graphs.csv"
+  ],
   "spectra_files_in_archive": 0,
+  "chlorine_missing_with_empty_branch": 6,
   "flags": {
     "smiles_empty": 1,
     "smiles_unparseable": 7,

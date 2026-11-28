@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 
 from . import data as D
-from .fetch import FILES, sha256
+from .fetch import FILES, SPECTRUM_SUFFIXES, sha256
 
 CITATION_DATA = ("Jafari, M. (2026). Dataset for \"From FTIR Spectra to Gas Permeability: Machine Learning for "
                  "Polymer Membrane Screening\". University of Bath Research Data Archive. "
@@ -38,6 +38,9 @@ def run_audit(raw_dir: pathlib.Path, results_dir: pathlib.Path, docs_dir: pathli
         "item_max": int(d["Item"].max()),
         "labels_present": {gas: int(d[gas].notna().sum()) for gas in D.GASES},
         "co2_min_barrer": float(co2.min()),
+        "co2_min_item": int(d.loc[co2.idxmin(), "Item"]),
+        # How isolated the lowest value is: the gap, in orders of magnitude, to the next lowest.
+        "co2_log10_gap_lowest_to_next": float(np.log10(co2.nsmallest(2).iloc[1]) - np.log10(co2.min())),
         "co2_min_polymer": str(d.loc[co2.idxmin(), "Polymer"]),
         "co2_max_barrer": float(co2.max()),
         "co2_max_polymer": str(d.loc[co2.idxmax(), "Polymer"]),
@@ -57,7 +60,9 @@ def run_audit(raw_dir: pathlib.Path, results_dir: pathlib.Path, docs_dir: pathli
         "spectra_per_polymer_max": int(per_poly.max()),
         "graphs_items_not_in_dataset": sorted(int(x) for x in set(g["Item"]) - set(d["Item"])),
         "spectra_rows_for_missing_items": int(g["Item"].isin(set(g["Item"]) - set(d["Item"])).sum()),
-        "spectra_files_in_archive": 0,
+        "deposit_files": sorted(FILES),
+        "spectra_files_in_archive": sum(n.lower().endswith(SPECTRUM_SUFFIXES) for n in FILES),
+        "chlorine_missing_with_empty_branch": int((f.chlorine_missing & f.empty_branch).sum()),
         "flags": {c: int(f[c].sum()) for c in flag_cols},
         "shared_smiles_groups": int(f.loc[f.shared_smiles, "canonical_smiles"].nunique()),
         "structure_ok": int(f["structure_ok"].sum()),

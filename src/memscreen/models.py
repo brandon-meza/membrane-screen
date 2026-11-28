@@ -71,6 +71,11 @@ def conformal_quantile(kind, feature_set, params, X, y, groups, alpha=0.1, seed=
         p = pipeline(kind, feature_set, seed).set_params(**params)
         p.fit(X.iloc[tr], y[tr])
         res[te] = np.abs(y[te] - p.predict(X.iloc[te]))
+    return conformal_rank(res, alpha)
+
+
+def conformal_rank(res: np.ndarray, alpha: float) -> float:
+    """The k-th smallest residual, k = ceil((1 - alpha)(n + 1)); infinite when k > n (too few residuals)."""
     n = len(res)
-    q = min(1.0, np.ceil((1 - alpha) * (n + 1)) / n)
-    return float(np.quantile(res, q, method="higher"))
+    k = int(np.ceil((1 - alpha) * (n + 1)))
+    return float("inf") if k > n else float(np.sort(res)[k - 1])

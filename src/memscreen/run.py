@@ -15,6 +15,7 @@ from .metrics import compute_all
 from .models import CONFIGS, MAIN, conformal_quantile, fit_nested
 
 MIN_POOL = 12
+ABLATIONS = {"rf_F3+Tm": ("rf", "F3+Tm")}
 SEEDS = list(range(10))
 
 
@@ -30,12 +31,15 @@ def s2_holdouts(t: pd.DataFrame) -> list[str]:
 def s2_splits(t: pd.DataFrame):
     for fam in s2_holdouts(t):
         te = np.flatnonzero(t["family"].to_numpy() == fam)
-        tr = np.flatnonzero(t["family"].to_numpy() != fam)
+        # Grouping unit for every split is the canonical SMILES: a structure in the held-out family is removed
+        # from training even when another polymer with that structure is filed under a different family.
+        held = set(t["group"].to_numpy()[te])
+        tr = np.flatnonzero((t["family"].to_numpy() != fam) & ~t["group"].isin(held).to_numpy())
         yield fam, tr, te
 
 
 def _one(t, tr, te, cfg, seed, conformal=False, shuffle_labels=False):
-    kind, fs = CONFIGS[cfg] if cfg in CONFIGS else ("rf", "F3+Tm")
+    kind, fs = (CONFIGS | ABLATIONS)[cfg]   # KeyError on an unknown name, never a silent default
     Xtr, Xte = t.iloc[tr], t.iloc[te]
     ytr = t["y"].to_numpy()[tr].copy()
     if shuffle_labels:

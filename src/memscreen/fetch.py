@@ -10,8 +10,9 @@ import pathlib
 import urllib.request
 
 BASE = "https://researchdata.bath.ac.uk/1709"
+SPECTRUM_SUFFIXES = (".jdx", ".dx", ".spa", ".spc", ".sp", ".0")
 FILES = {
-    # name: (path on the archive, sha256 of the v1 file, 9 Sep 2026)
+    # Every file in the deposit (v1, 9 Sep 2026): name: (path on the archive, sha256)
     "Dataset.csv": ("4/Dataset.csv", "df0fc3a5ca477f394291985d3f036c76b29f698d35eabdcc9f495ef8f28a8c2f"),
     "graphs.csv": ("2/graphs.csv", "d1e9d96731c33c3db1a2e485cdfab95bda7a238cd83f4cb30bfbff9f9ae02117"),
     "Gas_Permeability_ML_Pipeline.ipynb": (
@@ -40,6 +41,10 @@ def fetch(raw_dir: pathlib.Path, force: bool = False) -> dict[str, str]:
             tmp = dest.with_suffix(dest.suffix + ".part")
             with urllib.request.urlopen(f"{BASE}/{rel}", timeout=60) as r, open(tmp, "wb") as f:
                 f.write(r.read())
+            got = sha256(tmp)
+            if got != expected:   # keep the good file (if any); never replace it with a bad download
+                tmp.unlink()
+                raise RuntimeError(f"checksum mismatch for downloaded {name}: expected {expected}, got {got}")
             tmp.replace(dest)
         got = sha256(dest)
         if got != expected:

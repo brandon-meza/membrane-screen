@@ -83,3 +83,24 @@ structure (SMILES), the glass transition temperature Tg, the morphology category
 - 2026-11-26, after the smoke test (2 repeats, not reported), before the full run: the Spearman correlation of the
   median baseline is reported as undefined. It predicts one constant per fold, so a rank correlation of it carries no
   information. Reporting fix only; no model, split or metric definition changed.
+- 2026-11-28, after publication, in a code review. Four deviations between this document and the code, all
+  found at once and all fixed in favour of what is written here. No rule was changed to match the code.
+  1. **S1 reported the wrong estimator.** This document says S1 metrics are computed per repeat and reported
+     as the mean over repeats. The table printed metrics of the repeat-averaged predictions, which is an
+     ensemble of ten models and so scores better than any single run. The table now prints the mean over
+     repeats with its spread; the bootstrap interval still comes from the repeat-averaged predictions as
+     written above. The main model's S1 MAE moves from 0.61 to 0.62, and the shuffled-label control from
+     0.86 and Spearman 0.09 to 0.90 and 0.03, closer to the zero a leak-free pipeline must give.
+  2. **The S2 family hold-out ignored the grouping unit.** The grouping unit for every split is the canonical
+     SMILES, but S2 split on the family name alone, so a structure filed under two families could sit in
+     training and test at once. The main set was unaffected (no shared structure crosses a family); in the
+     sensitivity set 8 structures did. Training folds now also drop every structure present in the held-out
+     family, and a test covers it.
+  3. **The S2 summaries pooled "Other".** This document says the mixed `Other` pool is reported on its own
+     line. The five-to-measure summary and the conformal coverage summary averaged it in with the named
+     families. Both now cover the named families only. The main model's S2 picks in the top fifth fall from
+     1.25 to 0.67 against a chance of 1.10, so the conclusion changes: over the named families the choice is
+     worse than chance, not near it.
+  4. **The conformal quantile was one order statistic too high.** The threshold is the k-th smallest residual
+     with k = ceil((1 - alpha)(n + 1)); the code took the (k+1)-th. Intervals were slightly too wide. The
+     corrected rule is covered by a test, including the case k > n, where no finite threshold exists.
