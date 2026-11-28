@@ -44,7 +44,7 @@ would learn from silently. They are listed, flagged by rule, and kept out of the
 - No SMILES is corrected by hand. The **main set** keeps only polymers that pass every structure check; a
   **sensitivity set** keeps every parseable SMILES, errors included, to show what the errors change.
 
-## Method (fixed in [`docs/PROTOCOL.md`](docs/PROTOCOL.md) before any model code; see the git history)
+## Method (fixed in [`docs/PROTOCOL.md`](docs/PROTOCOL.md) before any model code; see the `history` branch)
 - Target: log10 CO2 permeability. Inputs: Tg, category, family (metadata) and a fixed list of RDKit descriptors of
   the repeat unit (structure). Never inputs: names, ids, the `Atoms` column, any other gas.
 - Models: median baseline, ridge, random forest; main model declared in advance (random forest, metadata +
